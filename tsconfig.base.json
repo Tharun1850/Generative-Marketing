@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@genmarketing/shared": ["packages/shared/src/index.ts"],
+      "@genmarketing/shared/*": ["packages/shared/src/*"],
+      "@genmarketing/db": ["packages/db/src/index.ts"],
+      "@genmarketing/db/*": ["packages/db/src/*"]
+    }
+  }
+}

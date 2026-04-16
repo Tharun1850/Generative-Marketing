@@ -1,0 +1,2 @@
+-- Placeholder migration for the clean-room GenMarketing OSS scaffold.
+-- Replace with generated Drizzle migrations once the package is wired to a real database.

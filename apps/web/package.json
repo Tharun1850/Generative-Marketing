@@ -1,0 +1,22 @@
+{
+  "name": "@genmarketing/web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:smoke": "rm -rf .tmp-web-smoke && tsc --module CommonJS --moduleResolution Node --target ES2022 --lib ES2022,DOM --types node --outDir .tmp-web-smoke --rootDir src src/lib/api.smoke.test.ts src/lib/web-data.smoke.test.ts && node --test .tmp-web-smoke/lib/api.smoke.test.js .tmp-web-smoke/lib/web-data.smoke.test.js && rm -rf .tmp-web-smoke"
+  },
+  "dependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "typescript": "^5.6.3"
+  }
+}
